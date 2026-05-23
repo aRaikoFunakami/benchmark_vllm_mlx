@@ -1,0 +1,92 @@
+Model: mlx-community/Qwen3.6-27B-8bit
+Started: 2026-05-19 09:00:54
+
+
+============================================================
+vllm-mlx Performance Benchmark
+============================================================
+Model             mlx-community/Qwen3.6-27B-8bit
+Hardware          M3 Ultra (256 GB)
+Memory Bandwidth  800 GB/s
+GPU Cores         80
+Prompts           1
+Max Tokens        512
+Temperature       0.0
+============================================================
+
+Loading model: mlx-community/Qwen3.6-27B-8bit...
+Fetching 17 files:   0%|          | 0/17 [00:00<?, ?it/s]Fetching 17 files: 100%|██████████| 17/17 [00:00<00:00, 63268.12it/s]
+Fetching 17 files:   0%|          | 0/17 [00:00<?, ?it/s]Fetching 17 files: 100%|██████████| 17/17 [00:00<00:00, 45824.66it/s]
+[MTP inject] MTP weights not found in /Users/raiko/.cache/huggingface/hub/models--mlx-community--Qwen3.6-27B-8bit/snapshots/c5a593c1475a746e43a543b0a02bd2b357e5745f
+Model loaded in 8.98s
+
+Prompt Distribution:
+Short (<20 tokens)  1
+Medium (20-100)     0
+Long (100+)         0
+Total input tokens  6
+
+Running 1 warmup run(s)...
+Model memory: 27.80 GB (MLX peak)
+Warmup complete.
+
+Per-Run Results:
+  Run    Input    Output    TTFT (ms)    Gen TPS
+-----  -------  --------  -----------  ---------
+    1        6       331        251.1       23.7
+
+
+============================================================
+BENCHMARK RESULTS
+============================================================
+
+Model          mlx-community/Qwen3.6-27B-8bit
+Hardware       M3 Ultra (256 GB)
+Total Runs     1
+Input Tokens   6
+Output Tokens  331
+Total Time     14.19s
+
+Performance Metrics:
+Metric                        Mean        P95/Max
+----------------------------  ----------  ----------
+TTFT (Time to First Token)    251.1 ms    251.1 ms
+TPOT (Time Per Output Token)  42.25 ms    42.25 ms
+Generation Speed              23.7 tok/s  23.7 tok/s
+Processing Speed              23.9 tok/s  -
+Latency (per request)         14.19s      14.19s
+
+Throughput:
+Total Throughput  23.7 tok/s
+Requests/Second   0.07 req/s
+
+Resource Usage:
+Process Memory (peak)  27.21 GB
+MLX Peak Memory        26.81 GB
+MLX Cache Memory       0.20 GB
+System Memory          44.1 / 256 GB (17%)
+
+============================================================
+
+Results saved to: benchmarks/mlx-community__Qwen3.6-27B-8bit.json
+       25.17 real         5.48 user         6.38 sys
+         29477928960  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             1833789  page reclaims
+                  16  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                  15  messages sent
+                  45  messages received
+                   0  signals received
+                2075  voluntary context switches
+              191844  involuntary context switches
+        105860935182  instructions retired
+         41900116939  cycles elapsed
+         31462151696  peak memory footprint
+
+Exit status: 0
+Finished: 2026-05-19 09:01:19

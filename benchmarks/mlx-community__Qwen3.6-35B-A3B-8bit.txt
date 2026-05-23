@@ -1,0 +1,92 @@
+Model: mlx-community/Qwen3.6-35B-A3B-8bit
+Started: 2026-05-19 09:02:32
+
+
+============================================================
+vllm-mlx Performance Benchmark
+============================================================
+Model             mlx-community/Qwen3.6-35B-A3B-8bit
+Hardware          M3 Ultra (256 GB)
+Memory Bandwidth  800 GB/s
+GPU Cores         80
+Prompts           1
+Max Tokens        512
+Temperature       0.0
+============================================================
+
+Loading model: mlx-community/Qwen3.6-35B-A3B-8bit...
+Fetching 19 files:   0%|          | 0/19 [00:00<?, ?it/s]Fetching 19 files: 100%|██████████| 19/19 [00:00<00:00, 17840.11it/s]
+Fetching 19 files:   0%|          | 0/19 [00:00<?, ?it/s]Fetching 19 files: 100%|██████████| 19/19 [00:00<00:00, 140549.87it/s]
+[MTP inject] MTP weights not found in /Users/raiko/.cache/huggingface/hub/models--mlx-community--Qwen3.6-35B-A3B-8bit/snapshots/e06a74e6236a60c8367e1a3214e83d8b61b637b0
+Model loaded in 10.17s
+
+Prompt Distribution:
+Short (<20 tokens)  1
+Medium (20-100)     0
+Long (100+)         0
+Total input tokens  6
+
+Running 1 warmup run(s)...
+Model memory: 34.77 GB (MLX peak)
+Warmup complete.
+
+Per-Run Results:
+  Run    Input    Output    TTFT (ms)    Gen TPS
+-----  -------  --------  -----------  ---------
+    1        6       344        142.5       87.7
+
+
+============================================================
+BENCHMARK RESULTS
+============================================================
+
+Model          mlx-community/Qwen3.6-35B-A3B-8bit
+Hardware       M3 Ultra (256 GB)
+Total Runs     1
+Input Tokens   6
+Output Tokens  344
+Total Time     4.05s
+
+Performance Metrics:
+Metric                        Mean        P95/Max
+----------------------------  ----------  ----------
+TTFT (Time to First Token)    142.5 ms    142.5 ms
+TPOT (Time Per Output Token)  11.40 ms    11.40 ms
+Generation Speed              87.7 tok/s  87.7 tok/s
+Processing Speed              42.1 tok/s  -
+Latency (per request)         4.05s       4.05s
+
+Throughput:
+Total Throughput  86.4 tok/s
+Requests/Second   0.25 req/s
+
+Resource Usage:
+Process Memory (peak)  34.89 GB
+MLX Peak Memory        34.38 GB
+MLX Cache Memory       0.08 GB
+System Memory          51.8 / 256 GB (20%)
+
+============================================================
+
+Results saved to: benchmarks/mlx-community__Qwen3.6-35B-A3B-8bit.json
+       15.64 real         5.50 user         6.96 sys
+         37726633984  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             2337314  page reclaims
+                   5  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                  15  messages sent
+                  46  messages received
+                   0  signals received
+                2311  voluntary context switches
+              144236  involuntary context switches
+        116993686022  instructions retired
+         43917267384  cycles elapsed
+         38747794744  peak memory footprint
+
+Exit status: 0
+Finished: 2026-05-19 09:02:48

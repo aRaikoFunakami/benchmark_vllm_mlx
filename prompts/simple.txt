@@ -1,0 +1,1 @@
+playwright-mcp を使い www.yahoo.co.jp を開き、タイトルを取得し出力しなさい

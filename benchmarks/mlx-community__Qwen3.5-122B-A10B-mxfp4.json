@@ -1,0 +1,39 @@
+{
+  "type": "llm",
+  "model": "mlx-community/Qwen3.5-122B-A10B-mxfp4",
+  "hardware": {
+    "chip": "M3 Ultra",
+    "memory_gb": 256.0,
+    "bandwidth_gbs": 800
+  },
+  "num_runs": 1,
+  "total_prompt_tokens": 6,
+  "total_generated_tokens": 298,
+  "total_time_seconds": 5.018006249971222,
+  "ttft_ms": {
+    "mean": 163.12820900930092,
+    "min": 163.12820900930092,
+    "max": 163.12820900930092,
+    "p50": 163.12820900930092,
+    "p95": 163.12820900930092
+  },
+  "tpot_ms": {
+    "mean": 16.34535086866443,
+    "min": 16.34535086866443,
+    "max": 16.34535086866443
+  },
+  "tokens_per_second": {
+    "generation_mean": 61.17947592774492,
+    "generation_max": 61.17947592774492,
+    "processing_mean": 36.78088563859549,
+    "total_throughput": 60.581829686191284
+  },
+  "latency_seconds": {
+    "mean": 5.017697417002637,
+    "min": 5.017697417002637,
+    "max": 5.017697417002637,
+    "p50": 5.017697417002637,
+    "p95": 5.017697417002637
+  },
+  "requests_per_second": 0.19928233449405028
+}

@@ -1,0 +1,42 @@
+Model: mlx-community/Qwen3.5-122B-A10B-bf16
+Started: 2026-05-19 08:58:01
+
+
+============================================================
+vllm-mlx Performance Benchmark
+============================================================
+Model             mlx-community/Qwen3.5-122B-A10B-bf16
+Hardware          M3 Ultra (256 GB)
+Memory Bandwidth  800 GB/s
+GPU Cores         80
+Prompts           1
+Max Tokens        512
+Temperature       0.0
+============================================================
+
+Loading model: mlx-community/Qwen3.5-122B-A10B-bf16...
+Fetching 59 files:   0%|          | 0/59 [00:00<?, ?it/s]Fetching 59 files: 100%|██████████| 59/59 [00:00<00:00, 5534.13it/s]
+Fetching 59 files:   0%|          | 0/59 [00:00<?, ?it/s]Fetching 59 files: 100%|██████████| 59/59 [00:00<00:00, 7228.60it/s]
+time: command terminated abnormally
+       64.70 real         1.49 user        40.88 sys
+        187217018880  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+            14657204  page reclaims
+                  22  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                  15  messages sent
+                  46  messages received
+                   0  signals received
+               11509  voluntary context switches
+              141407  involuntary context switches
+        239567270417  instructions retired
+        121857092834  cycles elapsed
+        239974392504  peak memory footprint
+time: signal: Invalid argument
+
+Exit status: 1
+Finished: 2026-05-19 08:59:05

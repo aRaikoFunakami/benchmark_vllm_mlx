@@ -1,0 +1,94 @@
+Model: mlx-community/Qwen3.5-397B-A17B-4bit
+Started: 2026-05-19 08:59:28
+
+
+============================================================
+vllm-mlx Performance Benchmark
+============================================================
+Model             mlx-community/Qwen3.5-397B-A17B-4bit
+Hardware          M3 Ultra (256 GB)
+Memory Bandwidth  800 GB/s
+GPU Cores         80
+Prompts           1
+Max Tokens        512
+Temperature       0.0
+============================================================
+
+Loading model: mlx-community/Qwen3.5-397B-A17B-4bit...
+Fetching 56 files:   0%|          | 0/56 [00:00<?, ?it/s]Fetching 56 files: 100%|██████████| 56/56 [00:00<00:00, 8719.97it/s]
+Fetching 56 files:   0%|          | 0/56 [00:00<?, ?it/s]Fetching 56 files: 100%|██████████| 56/56 [00:00<00:00, 12575.28it/s]
+[MTP inject] MTP weights not found in /Users/raiko/.cache/huggingface/hub/models--mlx-community--Qwen3.5-397B-A17B-4bit/snapshots/39159bd8aa74f5c8446d2b2dc584f62bb51cb0d3
+Model loaded in 51.64s
+
+Prompt Distribution:
+Short (<20 tokens)  1
+Medium (20-100)     0
+Long (100+)         0
+Total input tokens  6
+
+Running 1 warmup run(s)...
+[WARNING] Generating with a model that requires 212620 MB which is close to the maximum recommended size of 228065 MB. This can be slow. See the documentation for possible work-arounds: https://github.com/ml-explore/mlx-lm/tree/main#large-models
+Model memory: 208.11 GB (MLX peak)
+Warmup complete.
+
+[WARNING] Generating with a model that requires 212620 MB which is close to the maximum recommended size of 228065 MB. This can be slow. See the documentation for possible work-arounds: https://github.com/ml-explore/mlx-lm/tree/main#large-models
+Per-Run Results:
+  Run    Input    Output    TTFT (ms)    Gen TPS
+-----  -------  --------  -----------  ---------
+    1        6       512          197       41.1
+
+
+============================================================
+BENCHMARK RESULTS
+============================================================
+
+Model          mlx-community/Qwen3.5-397B-A17B-4bit
+Hardware       M3 Ultra (256 GB)
+Total Runs     1
+Input Tokens   6
+Output Tokens  512
+Total Time     12.62s
+
+Performance Metrics:
+Metric                        Mean        P95/Max
+----------------------------  ----------  ----------
+TTFT (Time to First Token)    197.0 ms    197.0 ms
+TPOT (Time Per Output Token)  24.31 ms    24.31 ms
+Generation Speed              41.1 tok/s  41.1 tok/s
+Processing Speed              30.5 tok/s  -
+Latency (per request)         12.62s      12.62s
+
+Throughput:
+Total Throughput  41.1 tok/s
+Requests/Second   0.08 req/s
+
+Resource Usage:
+Process Memory (peak)  154.00 GB
+MLX Peak Memory        207.85 GB
+MLX Cache Memory       0.23 GB
+System Memory          225.4 / 256 GB (88%)
+
+============================================================
+
+Results saved to: benchmarks/mlx-community__Qwen3.5-397B-A17B-4bit.json
+       68.59 real         9.29 user        42.86 sys
+        186787151872  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+            13698884  page reclaims
+                  97  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                  15  messages sent
+                  46  messages received
+                   0  signals received
+                8058  voluntary context switches
+              575176  involuntary context switches
+        433258173003  instructions retired
+        183154554765  cycles elapsed
+        225268233680  peak memory footprint
+
+Exit status: 0
+Finished: 2026-05-19 09:00:37

@@ -1,0 +1,30 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.claude
+.github
+.playwright-mcp
+.mcp.json
+bfcl_logs
+bfcl_server_logs
+bfcl_runs
+bfcl_results
+
+# sample
+sample.sh
+sample_commands.md
+
+#
+.DS_Store
+.env
+.env.*
+outputs/
+server_logs/
+.bfcl_categories.lock
